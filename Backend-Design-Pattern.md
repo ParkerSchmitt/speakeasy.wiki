@@ -1,4 +1,4 @@
-# Backend Design Pattern
+# Overview
 The backend of Speakeasy follows the Model-View-Controller (MVC) design pattern, which is a widely used pattern in web development. In the Speakeasy backend, the MVC pattern is extended to include a mediator and repository layer, resulting in the following structure:
 
 View Model -> Controller -> Mediator -> Repository
