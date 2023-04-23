@@ -7,7 +7,7 @@ This wiki is designed to provide developers and users with important information
 
 ## Table of Contents:
 
-* Backend Design Pattern
+* [Backend Design Pattern](https://github.com/ksu-cs-projects-2022-2023/spring2023-ParkerSchmitt/wiki/Backend-Design-Pattern)
 * Backend API routes
 * Frontend Design Pattern
 * Spaced Repetition Systems
