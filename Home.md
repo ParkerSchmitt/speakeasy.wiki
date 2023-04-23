@@ -3,9 +3,12 @@ Speakeasy is an innovative language learning app that utilizes spaced repetition
 
 This wiki is designed to provide developers and users with important information about the project, including backend and frontend design patterns, features, and the spaced repetition algorithm used to drive the app's learning engine.
 
+
+
 ## Table of Contents:
 
 * Backend Design Pattern
 * Backend API routes
 * Frontend Design Pattern
 * Spaced Repetition Systems
+* Deployments
