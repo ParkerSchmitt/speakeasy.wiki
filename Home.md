@@ -9,6 +9,7 @@ This wiki is designed to provide developers and users with important information
 
 * [Backend Design Pattern](https://github.com/ksu-cs-projects-2022-2023/spring2023-ParkerSchmitt/wiki/Backend-Design-Pattern)
 * [Backend API Routes](https://github.com/ksu-cs-projects-2022-2023/spring2023-ParkerSchmitt/wiki/Backend-Api-Routes)
+* [Env Setup Files](https://github.com/ksu-cs-projects-2022-2023/spring2023-ParkerSchmitt/wiki/Env-Setup-Files)
 * Frontend Design Pattern
 * Spaced Repetition Systems
 * Deployments
