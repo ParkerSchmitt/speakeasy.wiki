@@ -1,6 +1,7 @@
 Files
 
 otel-collector-config.yaml
+`
 receivers:
   filelog:
     include: [ logs/backend.log ]
@@ -29,3 +30,4 @@ service:
       receivers: [filelog]
       processors: [batch]
       exporters: [ otlp/log ]
+`
